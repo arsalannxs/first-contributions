@@ -9246,7 +9246,7 @@ Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step 
 -S.Bharath Ram this is my first open source contribution (https://github.com/BR2005/)
 - Payal Pal - Curious, that's why I'm collecting skills
 - [N.Ganitha](https://github.com/Ganitha-N)
-
+- [Arsalan Ansari] (https://github.com/arsalannxs) first open source contribution.
 - [Venkat](https://github.com/venkat-2006) - My first contribution to this project.
 hi yogi was hear.
 - [Kanishka](https://github.com/kanishka283) - Learning and growing!

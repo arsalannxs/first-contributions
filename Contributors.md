@@ -9258,7 +9258,6 @@ hi yogi was hear.
 - [sayeema-11](https://github.com/sayeema-11)
 - [aoyawale](https://github.com/aoyawale) - Hola!
 - [AlexBell](https://github.com/AlexanderMBell) - 12/1/2026
-- [Arsalan Anasri] (https://github.com/arsalannxs) - My first open source contribution!
 - [gagann1] - build to scale
 - [yashverma-cyber](https://github.com/yashverma-cyber) - Starting of a new Journey in OSC!
 [Om Mehta](https://github.com/omji48)
